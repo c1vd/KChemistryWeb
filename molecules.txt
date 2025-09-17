@@ -1,0 +1,690 @@
+Cyclacillin	C15H23N3O4S
+Salbutamol	C13H21NO3
+Levobupivacaine	C18H28N2O
+Cromoglicic acid	C23H16O11
+Ganciclovir	C9H13N5O4
+Hydroxyurea	CH4N2O2
+Ketoprofen	C16H14O3
+Edrophonium	C10H16NO
+Clobetasol propionate	C25H32ClFO5
+Balsalazide	C17H15N3O6
+Sulfamethoxazole	C10H11N3O3S
+Glyburide	C23H28ClN3O5S
+Minocycline	C23H27N3O7
+Guanfacine	C9H9Cl2N3O
+Bethanechol	C7H17N2O2
+Isosorbide Mononitrate	C6H9NO6
+Trichlormethiazide	C8H8Cl3N3O4S2
+Mycophenolic acid	C17H20O6
+Amlexanox	C16H14N2O4
+Irbesartan	C25H28N6O
+Topotecan	C23H23N3O5
+Ethinamate	C9H13NO2
+Probenecid	C13H19NO4S
+Mercaptopurine	C5H4N4S
+Cerulenin	C12H17NO3
+Procainamide	C13H21N3O
+Tolterodine	C22H31NO
+Carphenazine	C23H29N3O2S
+Hydroxystilbamidine Isethionate	C20H28N4O9S2
+Thalidomide	C13H10N2O4
+Melphalan	C13H18Cl2N2O2
+Gatifloxacin	C19H22FN3O4
+Lubiprostone	C20H32F2O5
+Fluocinonide	C26H32F2O7
+Abacavir	C14H18N6O
+Ibuprofen	C13H18O2
+Novobiocin	C31H36N2O11
+Benzylpenicillin	C16H18N2O4S
+Mimosine	C8H10N2O4
+Tocainide	C11H16N2O
+Praziquantel	C19H24N2O2
+Norfloxacin	C16H18FN3O3
+Amoxicillin	C16H19N3O5S
+Azlocillin	C20H23N5O6S
+Oxybutynin	C22H31NO3
+Acetophenazine	C23H29N3O2S
+Isoprenaline	C11H17NO3
+Melatonin	C13H16N2O2
+Cefditoren	C19H18N6O5S3
+Glipizide	C21H27N5O4S
+Clonazepam	C15H10ClN3O3
+Dihydrotachysterol	C28H46O
+Atazanavir	C38H52N6O7
+Fludarabine	C10H12FN5O4
+Atorvastatin	C33H34FN2O5
+Etidronic acid	C2H8O7P2
+Deslanoside	C47H74O19
+Tegaserod	C16H23N5O
+Vigabatrin	C6H11NO2
+Streptomycin	C21H39N7O12
+Orlistat	C29H53NO5
+Primaquine	C15H21N3O
+Iloprost	C22H32O4
+Deserpidine	C32H38N2O8
+Ouabain	C29H44O12
+Hesperetin	C16H14O6
+Fluvastatin	C24H26FNO4
+Oxamniquine	C14H21N3O3
+Leflunomide	C12H9F3N2O2
+Rosuvastatin	C22H28FN3O6S
+Flucytosine	C4H4FN3O
+Pimozide	C28H29F2N3O
+Capecitabine	C15H22FN3O6
+Arbutamine	C18H23NO4
+Levocabastine	C26H29FN2O2
+Methyprylon	C10H17NO2
+Trilostane	C20H27NO3
+Colistimethate	C58H105N16O28S5
+Cefuroxime	C16H16N4O8S
+Atovaquone	C22H19ClO3
+Diazoxide	C8H7ClN2O2S
+Gliclazide	C15H21N3O3S
+Phenacemide	C9H10N2O2
+Ambenonium	C28H42Cl2N4O2
+Tolbutamide	C12H18N2O3S
+Anisindione	C16H12O3
+Dutasteride	C27H30F6N2O2
+Bicalutamide	C18H14F4N2O4S
+Rabeprazole	C18H21N3O3S
+Prednicarbate	C27H36O8
+Proguanil	C11H16ClN5
+Pioglitazone	C19H20N2O3S
+Tiludronic acid	C7H9ClO6P2S
+Desoxycorticosterone Pivalate	C26H38O4
+Doxacurium chloride	C56H78Cl2N2O16
+Carvedilol	C24H26N2O4
+Levofloxacin	C18H20FN3O4
+Sulfinpyrazone	C23H20N2O3S
+Cefapirin	C17H17N3O6S2
+Cefadroxil	C16H17N3O5S
+Micafungin	C56H71N9O23S
+Amifostine	C5H15N2O3PS
+Diclofenamide	C6H6Cl2N2O4S2
+Sulfoxone	C14H16N2O6S3
+Cloxacillin	C19H18ClN3O5S
+Cefprozil	C18H19N3O5S
+Candicidin	C59H84N2O18
+Thiamylal	C12H18N2O2S
+Gemifloxacin	C18H20FN5O4
+Bupropion	C13H18ClNO
+Trimetrexate	C19H23N5O3
+Bretylium	C11H17BrN
+Terazosin	C19H25N5O4
+Amdinocillin	C15H23N3O3S
+Ofloxacin	C18H20FN3O4
+Cilostazol	C20H27N5O2
+Procarbazine	C12H19N3O
+Moclobemide	C13H17ClN2O2
+Kanamycin	C18H36N4O11
+Phenobarbital	C12H12N2O3
+Idarubicin	C26H27NO9
+Chlormezanone	C11H12ClNO3S
+Podofilox	C22H22O8
+Rescinnamine	C35H42N2O9
+Ifosfamide	C7H15Cl2N2O2P
+Propafenone	C21H27NO3
+Naloxone	C19H21NO4
+Domperidone	C22H24ClN5O2
+Fluoxymesterone	C20H29FO3
+Pergolide	C19H26N2S
+Ciclopirox	C12H17NO2
+Desflurane	C3H2F6O
+Clindamycin	C18H33ClN2O5S
+Oxymorphone	C17H19NO4
+Acebutolol	C18H28N2O4
+Brinzolamide	C12H21N3O5S3
+Flecainide	C17H20F6N2O3
+Estramustine	C23H31Cl2NO3
+Captopril	C9H15NO3S
+Zopiclone	C17H17ClN6O3
+Tubocurarine	C37H41N2O6
+Bromocriptine	C32H40BrN5O5
+Rifapentine	C47H64N4O12
+Levetiracetam	C8H14N2O2
+Nadolol	C17H27NO4
+Mitoxantrone	C22H28N4O6
+Lomustine	C9H16ClN3O2
+Ridogrel	C18H17F3N2O3
+Sparfloxacin	C19H22F2N4O3
+Dezocine	C16H23NO
+Levobunolol	C17H25NO3
+Clarithromycin	C38H69NO13
+Ceftriaxone	C18H18N8O7S3
+Fomepizole	C4H6N2
+Metipranolol	C17H27NO4
+Estazolam	C16H11ClN4
+Finasteride	C23H36N2O2
+Halofantrine	C26H30Cl2F3NO
+Dantrolene	C14H10N4O5
+Rifaximin	C43H51N3O11
+Ketamine	C13H16ClNO
+Budesonide	C25H34O6
+Quetiapine	C21H25N3O2S
+Mivacurium	C58H80N2O14
+Encainide	C22H28N2O2
+Paclitaxel	C47H51NO14
+Pemoline	C9H8N2O2
+Diphenidol	C21H27NO
+Saquinavir	C38H50N6O5
+Metoclopramide	C14H22ClN3O2
+Dexamethasone	C22H29FO5
+Levodopa	C9H11NO4
+Sevoflurane	C4H3F7O
+Aripiprazole	C23H27Cl2N3O2
+Epoprostenol	C20H32O5
+Gemfibrozil	C15H22O3
+Chloroxine	C9H5Cl2NO
+Isocarboxazid	C12H13N3O2
+Docetaxel	C43H53NO14
+Iodixanol	C35H44I6N6O15
+Olsalazine	C14H10N2O6
+Gliquidone	C27H33N3O6S
+Mitiglinide	C19H25NO3
+Ergonovine	C19H23N3O2
+Dasatinib	C22H26ClN7O2S
+Lisdexamfetamine	C15H25N3O
+Retapamulin	C30H47NO4S
+Lapatinib	C29H26ClFN4O4S
+Desonide	C24H32O6
+Decitabine	C8H12N4O4
+Posaconazole	C37H42F2N8O4
+Darunavir	C27H37N3O7S
+Telbivudine	C10H14N2O5
+Paliperidone	C23H27FN4O3
+Sunitinib	C22H27FN4O2
+Arformoterol	C19H24N2O4
+Hydralazine	C8H8N4
+Nelarabine	C11H15N5O5
+Carbetocin	C45H69N11O12S
+Lumiracoxib	C15H13ClFNO2
+Tetracosactide	C136H210N40O31S
+Fenoterol	C17H21NO4
+Glisoxepide	C20H27N5O5S
+Pirbuterol	C12H20N2O3
+Bismuth Subsalicylate	C7H5BiO4
+Bevantolol	C20H27NO4
+Glucosamine	C6H13NO5
+Practolol	C14H22N2O3
+Sulfacytine	C12H14N4O3S
+Sulfadoxine	C12H14N4O4S
+Rolitetracycline	C27H33N3O8
+Oxtriphylline	C12H21N5O3
+Fosamprenavir	C25H36N3O9PS
+Fosphenytoin	C16H15N2O6P
+Josamycin	C42H69NO15
+Kava	C14H16O3
+Polythiazide	C11H13ClF3N3O4S3
+Quinethazone	C10H12ClN3O3S
+Cefamandole	C18H18N6O5S2
+Cefazolin	C14H14N8O4S3
+Cefonicid	C18H18N6O8S3
+Cefoperazone	C25H27N9O8S2
+Cefotetan	C17H17N7O8S4
+Cefoxitin	C16H17N3O7S2
+Ceftizoxime	C13H13N5O5S2
+Cefradine	C16H19N3O4S
+Doxacurium chloride	C56H78Cl2N2O16
+Metocurine	C40H48N2O6
+Cilazapril	C22H31N3O5
+Forasartan	C23H28N8
+Saprisartan	C25H22BrF3N4O4S
+Spirapril	C22H30N2O5S2
+Tasosartan	C23H21N7O
+Amobarbital	C11H18N2O3
+Aprobarbital	C10H14N2O3
+Butethal	C10H16N2O3
+Heptabarbital	C13H18N2O3
+Hexobarbital	C12H16N2O3
+Mestranol	C21H26O2
+Penbutolol	C18H29NO2
+Troleandomycin	C41H67NO15
+Iohexol	C19H26I3N3O9
+Ephedrine	C10H15NO
+Procaterol	C16H22N2O3
+Quinupristin	C53H67N9O10S
+Aluminium monostearate	C18H37AlO4
+Cortisone acetate	C23H30O6
+Glycodiazine	C13H15N3O4S
+Paramethasone	C22H29FO5
+Mibefradil	C29H38FN3O3
+Sodium bicarbonate	CHNaO3
+Yohimbine	C21H26N2O3
+Bezafibrate	C19H20ClNO4
+Colchicine	C22H25NO6
+Digitoxin	C41H64O13
+Magnesium salicylate	C14H10MgO6
+Salicylic acid	C7H6O3
+Salsalate	C14H10O5
+Bismuth Subsalicylate	C7H5BiO4
+Temafloxacin	C21H18F3N3O3
+Danazol	C22H27NO2
+Clenbuterol	C12H18Cl2N2O
+Bambuterol	C18H29N3O5
+Tiotropium	C19H22NO4S2
+Ciclesonide	C32H44O7
+Pranlukast	C27H23N5O4
+Theobromine	C7H8N4O2
+Cefepime	C19H24N6O5S2
+Cefacetrile	C13H13N3O6S
+Ceftibuten	C15H14N4O6S2
+Cefpodoxime	C15H17N5O6S2
+Acenocoumarol	C19H15NO6
+Antrafenine	C30H26F6N4O2
+Testosterone Propionate	C22H32O3
+Paromomycin	C23H45N5O14
+Nitroxoline	C9H6N2O3
+Stepronin	C10H11NO4S2
+Alizapride	C16H21N5O2
+Ajmaline	C20H26N2O2
+Amrinone	C10H9N3O
+Oxybenzone	C14H12O3
+Almitrine	C26H29F2N7
+19-norandrostenedione	C18H24O2
+Alfacalcidol	C27H44O2
+Glutethimide	C13H15NO2
+Phenazopyridine	C11H11N5
+Gamma Hydroxybutyric Acid	C4H7O3
+5-Methoxy-N,N-diisopropyltryptamine	C17H26N2O
+Bufotenine	C12H16N2O
+Alpha-methyltryptamine	C11H14N2
+Dihydroetorphine	C25H35NO4
+Beta-hydroxyfentanyl	C22H28N2O2
+5-androstenedione	C19H26O2
+Diethyltryptamine	C14H20N2
+Ethylmorphine	C19H23NO3
+Acetorphine	C27H35NO5
+Bolasterone	C21H32O2
+Haloxazolam	C17H14BrFN2O2
+Codeine methylbromide	C19H24BrNO3
+Cyprenorphine	C26H33NO4
+Delta1-dihydrotestosterone	C19H28O2
+Barbital	C8H12N2O3
+Cathine	C9H13NO
+Embutramide	C17H27NO3
+Dimethyltryptamine	C12H16N2
+Aminorex	C9H10N2O
+Dipipanone	C24H31NO
+Barbituric acid derivative	C16H11F3N2O3S
+Etorphine	C25H33NO4
+Alphamethadol	C21H29NO
+Oxabolone	C18H26O3
+Difenoxin	C28H28N2O2
+Etoxeridine	C18H27NO4
+5-Alpha-Androstane-3-Beta,17beta-Diol	C19H32O2
+Delorazepam	C15H10Cl2N2O
+Hydromorphinol	C17H21NO4
+Benzoylecgonine	C16H19NO4
+Clostebol	C19H27ClO2
+Androstenediol	C19H30O2
+Ecgonine	C9H15NO3
+4-Androstenediol	C19H30O2
+5alpha-androstane-3alpha,17beta-diol	C19H32O2
+Desomorphine	C17H21NO2
+Chlorhexadol	C8H15Cl3O3
+4-Androstenedione	C19H26O2
+17alpha-methyl-4-hydroxynandrolone	C19H28O3
+Boldenone	C19H26O2
+Ethyl loflazepate	C18H14ClFN2O3
+Alpha-ethyltryptamine	C12H16N2
+Drotebanol	C19H27NO4
+Diprenorphine	C26H35NO4
+Dihydrocodeine	C18H23NO3
+Cloxazolam	C17H14Cl2N2O2
+Bromazepam	C14H10BrN3O
+Cathinone	C9H11NO
+Androstanedione	C19H28O2
+Chloral hydrate	C2H3Cl3O2
+Calusterone	C21H32O2
+Dihydromorphine	C17H21NO3
+Codeine-N-oxide	C18H21NO4
+Formebolone	C21H28O4
+Ohmefentanyl	C23H30N2O2
+Benzylmorphine	C24H25NO3
+Metrizamide	C18H22I3N3O8
+Oxprenolol	C15H23NO3
+Sulfamerazine	C11H12N4O2S
+Sulfamethazine	C12H14N4O2S
+Ursodeoxycholic acid	C24H40O4
+Ketazolam	C20H17ClN2O3
+Quazepam	C17H11ClF4N2S
+Everolimus	C53H83NO14
+Cinolazepam	C18H13ClFN3O2
+Nitrazepam	C15H11N3O3
+Cilastatin	C16H26N2O5S
+Imipenem	C12H17N3O4S
+Probucol	C31H48O2S2
+Tiaprofenic acid	C14H12O3S
+Lopinavir	C37H48N4O5
+Bacampicillin	C21H27N3O7S
+Meticillin	C17H20N2O6S
+Pivampicillin	C22H29N3O6S
+Pivmecillinam	C21H33N3O5S
+Tazobactam	C10H12N4O5S
+Ticarcillin	C15H16N2O6S2
+Propericiazine	C21H23N3OS
+Deferasirox	C21H15N3O4
+Valganciclovir	C14H22N6O5
+Hydroxychloroquine	C18H26ClN3O
+Acepromazine	C19H22N2OS
+Aceprometazine	C19H22N2OS
+Molindone	C16H24N2O2
+Phenindamine	C19H19N
+Pipotiazine	C24H33N3O3S2
+Zuclopenthixol	C22H25ClN2OS
+Isopropamide	C23H33N2O
+Lincomycin	C18H34N2O6S
+Etoricoxib	C18H15ClN2O2S
+5-Fluorouridine	C9H11FN2O6
+SC-74020	C29H42N4O6S
+Alpha-Phosphoribosylpyrophosphoric Acid	C5H13O14P3
+Deoxy-2-Fluoro-B-D-Cellotrioside	C18H30FO15
+2-Oxy-4-Hydroxy-5-(2-Hydrazinopyridine)Phenylalanine	C14H16N4O4
+2,2-Dimethylthiazolidine-4-Carboxylic Acid;(Dmt)Thiazolidine	C6H11NO2S
+Clorocruoro Hem	C33H30FeN4O5
+3,7,11,15-Tetramethyl-Hexadecan-1-Ol	C20H42O
+Sorbitol	C6H14O6
+N-Methyl-Pyridoxal-5&#39;-Phosphate	C9H13NO6P
+(5r)-6-(4-{[2-(3-Iodobenzyl)-3-Oxocyclohex-1-En-1-Yl]Amino}Phenyl)-5-Methyl-4,5-Dihydropyridazin-3(2h)-One	C24H24IN3O2
+(5z)-2-[(1s,2r)-1-Amino-2-Hydroxypropyl]-5-[(4-Amino-1h-Indol-3-Yl)Methylene]-3-(2-Hydroxyethyl)-3,5-Dihydro-4h-Imidazol-4-One	C17H19N5O4
+O1-Methyl-Glucose	C7H14O6
+Thymidine-5&#39;-Phosphate	C10H15N2O8P
+3,6-Dihydroxy-Xanthene-9-Propionic Acid	C16H14O5
+Genistein	C15H10O5
+N-Acetylmethionine	C7H13NO3S
+(R)-Mesopram	C14H19NO4
+O1-Methyl-4-Deoxy-4-Thio-Beta-D-Glucose	C7H14O5S
+7-Methyl-Gpppa	C21H30N10O17P3
+trans-2-hydroxycinnamic acid	C9H8O3
+Methyl 4,6-O-[(1r)-1-Carboxyethylidene]-Beta-D-Galactopyranoside	C10H16O8
+4-Hydroxybenzoyl Coenzyme A	C28H40N7O18P3S
+(5z)-5-(1h-Indol-3-Ylmethylene)-4h-Imidazol-4-One	C17H20N4O3
+Thiorphan	C12H15NO3S
+L-Guluronic Acid 6-Phosphate	C6H13O10P
+Roflumilast	C17H14Cl2F2N2O3
+2-Amino-3-[4-Hydroxy-6-Oxo-3-(2-Phenyl-Cyclopropylimino)-Cyclohexa-1,4-Dienyl]-Propionic Acid	C18H20N2O4
+1&#39;-Deazo-Thiamin Diphosphate	C13H19N3O7P2S
+3-(1,10-Phenanthrol-2-Yl)-L-Alanine	C15H13N3O2
+Adenosine-5&#39;-Diphosphate Monothiophosphate	C10H16N5O12P3S
+Phosphoribosyl Atp	C15H19N5O20P4
+Trans-O-Hydroxy-Alpha-Methyl Cinnamate	C10H12O3
+(S)-Des-Me-Ampa	C6H8N2O4
+ZK-800270	C7H7N3
+D-Myo-Inositol-Hexasulphate	C6H12O24S6
+8-azaguanine	C4H4N6O
+Nanaomycin D	C16H12O6
+Virginiamycin M1	C28H35N3O7
+4-(Hydroxymercury)Benzoic Acid	C7H6HgO3
+2,3-Dihydroxy-Benzoic Acid	C7H6O4
+Uridine-5&#39;-Diphosphate-N-Acetylmuramoyl-L-Alanine	C23H36N4O20P2
+Methacrylyl-Coenzyme A	C25H40N7O17P3S
+Trinitrotoluene	C7H5N3O6
+Fumarate	C4H2O4
+RU84687	C31H34N3O8P
+Propyl Trihydrogen Diphosphate	C3H10O7P2
+Benzene Hexacarboxylic Acid	C12H6O12
+6&#39;-Methyl-Thiamin Diphosphate	C13H20N4O7P2S
+Chymostatin	C31H41N7O6
+1-Hydroxy-1-Thio-Glycerol	C3H8O3S
+4-[5-Pyridin-4-Yl-1h-[1,2,4]Triazol-3-Yl]-Pyridine-2-Carbonitrile	C13H8N6
+N,N-dimethylarginine	C8H18N4O2
+beta-Mannobiose	C12H22O11
+P-Cresol	C7H8O
+Inhibitor Idd 384	C19H22N2O5S
+Bis(Adenosine)-5&#39;-Triphosphate	C20H27N10O16P3
+Indole Naphthyridinone	C22H22N4O2
+Dithioerythritol	C4H10O2S2
+Ribavirin	C8H12N4O5
+D-tartaric acid	C4H6O6
+N-Hydroxy-4-Phosphono-Butanamide	C4H8NO5P
+Uric Acid	C5H4N4O3
+beta-cellotriose	C18H32O16
+Rutin	C27H30O16
+(4e)-4-Aminohex-4-Enoic Acid	C6H11NO2
+Aicar	C9H15N4O8P
+2-(3,4-Dihydroxyphenyl)Acetic Acid	C8H8O4
+2,4-Dihydroxy-Trans Cinnamic Acid	C9H8O4
+L-Alfa-Lysophosphatidylcholine, Lauroyl	C20H43NO7P
+Prasterone	C19H28O2
+2-Phosphoglyceric Acid	C3H7O7P
+2,3,4,5,6-Pentafluorobenzyl Alcohol	C7H3F5O
+(3r)-4-(P-Toluenesulfonyl)-1,4-Thiazane-3-Carboxylicacid-L-Phenylalanine Ethyl Ester	C23H28N2O5S2
+Udp-Alpha-D-Xylopyranose	C14H22N2O16P2
+N-Methyl-Lysine	C7H16N2O2
+7,8-Diamino-Nonanoic Acid	C9H20N2O2
+2-Propenyl-N-Acetyl-Neuramic Acid	C14H23NO8
+Bis(Adenosine)-5&#39;-Pentaphosphate	C20H29N10O22P5
+Thio-Maltopentaose	C30H52O23S3
+(2z)-2-(Benzoylamino)-3-[4-(2-Bromophenoxy)Phenyl]-2-Propenoic Acid	C22H16BrNO4
+Analogue of Indinavir Drug	C39H50N4O6
+{3-[3-(3,4-Dimethoxy-Phenyl)-1-(1-{1-[2-(3,4,5-Trimethoxy-Phenyl)-Butyryl]-Piperidin-2yl}-Vinyloxy)-Propyl]-Phenoxy}-Acetic Acid	C38H47NO11
+Reduced Threonine	C4H11NO2
+2-Aminophenol	C6H7NO
+Isocitric Acid	C6H8O7
+3-[Aminoethylphosphoryl]-[1,2-Di-Palmitoyl]-Sn-Glycerol	C37H74NO8P
+(1s,3s,4s)-1,3,4-Triphospho-Myo-Inositol	C6H15O15P3
+Penciclovir	C10H15N5O3
+(S)-Wiskostatin	C17H18Br2N2O
+(4r,5s,6s,7r)-1,3-Dibenzyl-4,7-Bis(Phenoxymethyl)-5,6-Dihydroxy-1,3 Diazepan-2-One	C33H34N2O5
+L-Phospholactate	C3H7O6P
+3-(Oxalyl-Amino)-Naphthalene-2-Carboxylic Acid	C13H9NO5
+3-Chloroalaninate	C3H6ClNO2
+[3-(Dodecanoylamino)Propyl](Hydroxy)Dimethylammonium	C17H36N2O2
+Nalpha-(2-Naphthylsulfonylglycyl)-3-Amidino-D,L-Phenylalanine-Isopropylester	C20H24N4O5S
+O-Phosphoethanolamine	C3H10NO4P
+Allo-Isoleucine	C6H13NO2
+2-Amino-4-Butyl-5-Propylselenazole	C10H18N2Se
+CRA_17693	C24H17FN4O5
+Pyoverdine-Chromophore	C55H85N17O22
+N-Alpha-(2-Naphthylsulfonyl)-N(3-Amidino-L-Phenylalaninyl)Isopipecolinic Acid Methyl Ester	C27H30N4O5S
+D-Leucine	C6H13NO2
+Coprogen	C35H53FeN6O13
+N-Benzyl-4-Sulfamoyl-Benzamide	C14H14N2O3S
+Naphthalen-1-Yl-Acetic Acid	C12H10O2
+3,3&#39;,5,5&#39;-Tetraiodothyroacetic Acid	C14H8I4O4
+S-Adenosyl-L-Homocysteine	C14H20N6O5S
+3,4-Dihydroxy-1-Methylquinolin-2(1h)-One	C10H9NO3
+N-[Isoleucinyl]-N&#39;-[Adenosyl]-Diaminosufone	C16H26N8O6S
+D-4-Phosphoerythronic Acid	C4H9O8P
+3-Iodo-Tyrosine	C9H10INO3
+5-Hydroxy-2-(Hydroxymethyl)-4h-Pyran-4-One	C6H6O4
+4-[5-[2-(1-Phenyl-Ethylamino)-Pyrimidin-4-Yl]-1-Methyl-4-(3-Trifluoromethylphenyl)-1h-Imidazol-2-Yl]-Piperidine	C28H29F3N6
+Acetoacetic Acid	C4H6O3
+7-thionicotinamide-adenine-dinucleotide phosphate	C21H28N7O16P3S
+Dalfopristin	C34H50N4O9S
+(5-Oxo-5,6-Dihydro-Indolo[1,2-a]Quinazolin-7-Yl)-Acetic Acid	C17H12N2O3
+Beta-(2-Naphthyl)-Alanine	C13H13NO2
+Hemi-Babim	C16H14N6
+Methylumbelliferyl Sialic Acid	C21H25NO11
+3-Sulfinoalanine	C3H7NO4S
+CRA_10991	C20H20ClN3O2
+3-[3-(2,3-Dihydroxy-Propylamino)-Phenyl]-4-(5-Fluoro-1-Methyl-1h-Indol-3-Yl)-Pyrrole-2,5-Dione	C22H20FN3O4
+4-[3-Carboxymethyl-3-(4-Phosphonooxy-Benzyl)-Ureido]-4-[(3-Cyclohexyl-Propyl)-Methyl-Carbamoyl]Butyric Acid	C25H38N3O10P
+Adenosine-5&#39;-Monophosphate Glucopyranosyl-Monophosphate Ester	C16H25N5O15P2
+Dihydroxyacetone	C3H6O3
+M-Cresol	C7H8O
+Coa-S-Trimethylene-Acetyl-Tryptamine	C36H53N9O17P3S
+Glycerol-2-Phosphate	C3H9O6P
+Fusicoccin	C36H56O12
+2,6-Dihydroanthra/1,9-Cd/Pyrazol-6-One	C14H8N2O
+Pantothenic acid	C9H17NO5
+4-Flourobenzenesulfonamide	C6H6FNO2S
+Dimethylallyl Diphosphate	C5H12O7P2
+D-Alanine	C3H7NO2
+1-Amino-2,3-Dihydroxy-5-Hydroxymethyl Cyclohex-5-Ene	C7H13NO3
+Sp-Adenosine-3&#39;,5&#39;-Cyclic-Monophosphorothioate	C10H12N5O5PS
+Piclamilast	C18H18Cl2N2O3
+Adenylyl-3&#39;-5&#39;-Phospho-Uridine-3&#39;-Monophosphate	C19H25N7O15P2
+I-5	C17H10Cl2N2O4
+Phenyl Boronic Acid	C6H7BO2
+Quinolinic Acid	C7H5NO4
+(2r)-2-(Aminomethyl)-2,4-Dihydroxy-5-Oxo-3-(2-Oxoethyl)-2,5-Dihydro-1h-Imidazol-3-Ium	C6H10N3O5
+Ethyl Dihydrogen Diphosphate	C2H8O7P2
+4-Hydroxy-3-Methyl Butyl Diphosphate	C5H14O8P2
+N,4-Dihydroxy-N-Oxo-3-(Sulfooxy)Benzenaminium	C6H5NO7S
+2-(Trimethylammonium)Ethyl Thiol	C5H14NS
+2-Ammoniobut-3-Enoate, 2-Amino-3-Butenoate	C4H7NO2
+Monoisopropylphosphorylserine	C6H14NO6P
+10-{4-Dimethylamino-5-[4-Hydroxy-6-Methyl-5-(6-Methyl-5-Oxo-Tetrahydro-Pyran-2-Yloxy)-Tetrahydro-Pyrane-2-Yloxy]-6-Methyl-Tetrahydro-Pyran-2-Yloxy}-8-Ethyl-1,8,11-Trihydroxy-7,8,9,10-Tetrahydro-Naphthacene-5,12-Dione	C40H51NO13
+N-[(3z)-5-Tert-Butyl-2-Phenyl-1,2-Dihydro-3h-Pyrazol-3-Ylidene]-N&#39;-(4-Chlorophenyl)Urea	C20H21ClN4O
+Thiarsahydroxy-Cysteine	C3H8AsNO3S
+1-Ter-Butyl-3-P-Tolyl-1h-Pyrazolo[3,4-D]Pyrimidin-4-Ylamine	C16H19N5
+[1-(1-Methyl-4,5-Dioxo-Pent-2-Enylcarbamoyl)-2-Phenyl-Ethyl]-Carbamic Acid Benzyl Ester	C23H24N2O5
+Adenosine-3&#39;-5&#39;-Diphosphate	C10H15N5O10P2
+Pyridoxyl-Glutamic Acid-5&#39;-Monophosphate	C13H20N2O9P
+2-Tridecanoyloxy-Pentadecanoic Acid	C28H54O4
+Nz-(Dicarboxymethyl)Lysine	C9H16N2O6
+Castanospermine	C8H15NO4
+Threonine-Aspartic Ester	C8H16N2O6
+O3-Sulfonylgalactose	C6H12O9S
+Phosphoenolpyruvate	C3H5O6P
+Compound 12, N-Acetyl-4-[(Carboxycarbonyl)(2-Carboxyphenyl)Amino]-N-Pentyl-1-Napthylalaniamide	C29H31N3O7
+L-N(Omega)-Nitroarginine-2,4-L-Diaminobutyric Amide	C10H22N8O4
+Dithiane Diol	C4H8O2S2
+Beta-D-Glucopyranose Spirohydantoin	C8H12N2O7
+(3s)-Tetrahydrofuran-3-Yl (1r,2s)-3-[4-((1r)-2-{[(S)-Amino(Hydroxy)Methyl]Oxy}-2,3-Dihydro-1h-Inden-1-Yl)-2-Benzyl-3-Oxopyrrolidin-2-Yl]-1-Benzyl-2-Hydroxypropylcarbamate	C36H43N3O7
+2-Amino-8-Methylquinazolin-4(3h)-One	C9H9N3O
+N-Butyl Isocyanide	C5H9N
+2,3,5,6-Tetrafluoro-4-Methoxy-Benzamide	C8H5F4NO2
+Desulfo-Coenzyme A	C21H36N7O16P3
+{4-[2-Acetylamino-2-(3-Carbamoyl-2-Cyclohexylmethoxy-6,7,8,9-Tetrahydro-5h-Benzocyclohepten-5ylcarbamoyl)-Ethyl]-2-Phosphono-Phenyl}-Phosphonic Acid	C30H41N3O10P2
+Tryptophanyl-5&#39;amp	C21H24N7O8P
+4-[Hydroxy-[Methyl-Phosphinoyl]]-3-Oxo-Butanoic Acid	C5H9O5P
+L-2-Amino-4-(Guanidinooxy)Butyric Acid	C5H12N4O3
+(9r,10r)-9-(S-Glutathionyl)-10-Hydroxy-9,10-Dihydrophenanthrene	C24H27N3O7S
+4r-Fluoro-N6-Ethanimidoyl-L-Lysine	C8H16FN3O2
+O-acetyl-L-serine	C5H9NO4
+6,4&#39;-Dihydroxy-3-Methyl-3&#39;,5&#39;-Dibromoflavone	C16H10Br2O4
+1,2-Propanediol	C3H8O2
+2-Deoxy-D-Glucitol 6-(E)-Vinylhomophosphonate	C7H15O7P
+4,6-Dideoxyglucose	C6H12O4
+3&#39;-Phosphate-Adenosine-5&#39;-Diphosphate	C10H16N5O13P3
+3-Amino-8,9,10-Trihydroxy-7-Hydroxymethyl-6-Oxa-1,3-Diaza-Spiro[4.5]Decane-2,4-Dione	C8H13N3O7
+Oxidized Coenzyme A	C21H36N7O17P3S
+N-Carbamyl-D-Valine	C6H12N2O3
+Isocitrate Calcium Complex	C6H7CaO7
+3,4-Dihydrouracil	C4H6N2O2
+(2s,3s,8s,9s)-3-Amino-9-Methoxy-2,6,8-Trimethyl-10-Phenyldeca-4,6-Dienoic Acid	C20H29NO3
+Kaempherol	C15H10O6
+Bacteriochlorophyll A	C55H74MgN4O6
+5-Bromonicotinamide	C6H5BrN2O
+5-(Hydroxy-Methyl-Amino)-3-Methyl-Pyrrolidine-2-Carboxylic Acid	C7H14N2O3
+Pimelic Acid	C7H12O4
+Phosphoaspartate	C4H8NO7P
+[1-(4-Fluorobenzyl)Cyclobutyl]Methyl (1s)-1-[Oxo(1h-Pyrazol-5-Ylamino)Acetyl]Pentylcarbamate	C23H29FN4O4
+4-Diphosphocytidyl-2-C-Methyl-D-Erythritol 2-Phosphate	C14H26N3O17P3
+Cordycepin Triphosphate	C10H16N5O12P3
+Uridine diphosphate glucose	C15H24N2O17P2
+Isopropyl beta-D-thiogalactopyranoside	C9H18O5S
+Inositol 1,3,4,5-Tetrakisphosphate	C6H16O18P4
+5&#39;-Guanosine-Diphosphate-Monothiophosphate	C10H16N5O13P3S
+RU79256	C8H8O5S
+Glycyl-L-a-Aminopimelyl-E-(D-2-Aminoethyl)Phosphonate	C11H21N3O6P
+L-Rhamnose	C6H12O5
+1,4-Dithio-Alpha-D-Mannose	C6H12O4S2
+[1-(1-Benzyl-3-Hydroxy-2-Oxo-Propylcarbamoyl)-2-Phenyl-Ethyl]-Carbamic Acid Benzyl Ester	C27H28N2O5
+Acetylgalactosamine-4-Sulfate	C8H15NO9S
+Epothilone D	C27H41NO5S
+Tropinone	C8H13NO
+N-Hydroxy 1n(4-Methoxyphenyl)Sulfonyl-4-(Z,E-N-Methoxyimino)Pyrrolidine-2r-Carboxamide	C13H19N3O6S
+(S)-2-{Methyl-[2-(Naphthalene-2-Sulfonylamino)-5-(Naphthalene-2-Sulfonyloxy)-Benzoyl]-Amino}-Succinicacid	C32H26N2O10S2
+3,4-Dihydroxycinnamic Acid	C9H8O4
+2-Methylpentane-1,2,4-Triol	C6H14O3
+(2s)-2-Amino-4-(Methylsulfanyl)-1-Pyridin-2-Ylbutane-1,1-Diol	C10H16N2O2S
+N-(Sulfanylacetyl)Tyrosylprolylmethioninamide	C21H30N4O5S2
+D-Galctopyranosyl-1-On	C6H10O6
+Inhibitor BEA369	C34H40N2O9
+4-[5-(Trans-4-Aminocyclohexylamino)-3-Isopropylpyrazolo[1,5-a]Pyrimidin-7-Ylamino]-N,N-Dimethylbenzenesulfonamide	C23H33N7O2S
+16,17-Androstene-3-Ol	C19H30O
+N,N-bis(3-(D-gluconamido)propyl)deoxycholamide	C42H75N3O15
+Tl-3-093	C25H33N3O5
+Hyperforin	C35H52O4
+N6-Benzyl Adenosine-5&#39;-Diphosphate	C17H21N5O10P2
+N-acetyl-alpha-neuraminic acid	C11H19NO9
+Aspartyl-Adenosine-5&#39;-Monophosphate	C14H19N6O10P
+M-Aminophenylboronic Acid	C6H8BNO2
+2-(2f-Benzothiazolyl)-5-Styryl-3-(4f-Phthalhydrazidyl)Tetrazolium Chloride	C24H16N7O2S
+(2S,3S)-2-azanyl-3-methyl-pentanedioic acid	C6H11NO4
+Nd1-Phosphonohistidine	C6H11N3O5P
+Sucrosofate	C12H22O35S8
+5-Bromo-2&#39;-Deoxyuridine-5&#39;-Monophosphate	C9H12BrN2O8P
+D-Xylitol	C5H12O5
+2-(2-Hydroxy-5-Methoxy-Phenyl)-1h-Benzoimidazole-5-Carboxamidine	C15H15N4O2
+3-(5-Amino-7-Hydroxy-[1,2,3]Triazolo[4,5-D]Pyrimidin-2-Yl)-Benzoic Acid	C11H8N6O3
+NADH	C21H29N7O14P2
+RU85493	C32H36N3O9P
+Alpha-Cyclodextrin (Cyclohexa-Amylose)	C36H60O30
+Sinefungin	C15H23N7O5
+N-Methylmesoporphyrin	C35H40N4O4
+D-glucose	C6H12O6
+S-Hydroxycysteine	C3H7NO3S
+[Methyltelluro]Acetate	C3H5O2Te
+Pentanal	C5H10O
+1-O-[O-Nitrophenyl]-Beta-D-Galactopyranose	C12H15NO8
+Xylose-Derived Lactam Oxime	C5H10N2O4
+Maltosyl-Alpha (1,4)-D-Gluconhydroximo-1,5-Lactam	C18H32N2O15
+L-Xylulose 5-Phosphate	C5H13O7P
+Benzhydroxamic Acid	C7H7NO2
+2&#39;-Chloro-Biphenyl-2,3-Diol	C12H9ClO2
+Carboxymycobactin S	C36H51FeN5O12
+Huperzine A	C15H18N2O
+5-Chloryl-2,4,6-Quinazolinetriamine	C8H8ClN5O2
+2,4-Dihydroxy-3,3-Dimethyl-Butyrate	C6H11O4
+Dcka, 5,7-Dichlorokynurenic Acid	C10H5Cl2NO3
+7-Hydroxystaurosporine	C28H26N4O4
+N-Methyl-N-(10-Methylundecanoyl)-D-Seryl-L-Alanyl-N~1~-[(7s,10s,13s)-13-Carboxy-3,18-Dihydroxy-10-Methyl-8,11-Dioxo-9,12-Diazatricyclo[13.3.1.1~2,6~]Icosa-1(19),2(20),3,5,15,17-Hexaen-7-Yl]-N~1~-Methylglycinamide	C42H60N6O11
+3-{[(1r)-1-Benzyl-2-Sulfanylethyl]Amino}-3-Oxopropanoic Acid	C12H15NO3S
+Ribose	C5H10O5
+Guanosine-2&#39;-Monophosphate	C10H14N5O8P
+L-Histidine Beta Naphthylamide	C16H16N4O
+5-Amidino-Benzimidazole	C8H9N4
+Balanol Analog 2	C27H26N2O6
+6-[1-(3,5,5,8,8-Pentamethyl-5,6,7,8-Tetrahydronaphthalen-2-Yl)Cyclopropyl]Pyridine-3-Carboxylic Acid	C24H29NO2
+Formic Acid	CH2O2
+(S)-blebbistatin	C18H16N2O2
+4-Carbamoyl-1-Beta-D-Ribofuranosyl-Imidazolium-5-Olate-5&#39;-Phosphate	C9H14N3O9P
+3-[1-(3-Aminopropyl)-1h-Indol-3-Yl]-4-(1-Methyl-1h-Indol-3-Yl)-1h-Pyrrole-2,5-Dione	C24H22N4O2
+RU78262	C7H7O5P
+1-(2,6-Dichlorophenyl)-5-(2,4-Difluorophenyl)-7-Piperidin-4-Yl-3,4-Dihydroquinolin-2(1h)-One	C26H22Cl2F2N2O
+2-Amino-N,3,3-Trimethylbutanamide	C7H16N2O
+N-(4-Methoxybenzyl)-N&#39;-(5-Nitro-1,3-Thiazol-2-Yl)Urea	C12H12N4O4S
+Inhibitor of P38 Kinase	C15H14N2
+Rolipram	C16H21NO3
+1,4-Butanediol	C4H10O2
+2-Aminoethanesulfonic Acid	C2H7NO3S
+3-Chlorophenol	C6H5ClO
+5-[4-Tert-Butylphenylsulfanyl]-2,4-Quinazolinediamine	C18H20N4S
+7n-Methyl-8-Hydroguanosine-5&#39;-Diphosphate	C11H19N5O11P2
+Cytidine-3&#39;-Monophosphate	C9H14N3O8P
+Phosphonotyrosine	C9H12NO6P
+AL5424	C13H14N2O6S3
+2&#39;-Deoxyuridine 5&#39;-Alpha,Beta-Imido-Triphosphate	C9H16N3O13P3
+Di-Stearoyl-3-Sn-Phosphatidylethanolamine	C41H82NO8P
+N-{3-[(7ar,12as,12bs)-7-Oxo-1,3,4,6,7,7a,12a,12b-Octahydroindolo[2,3-a]Quinolizin-12(2h)-Yl]Propyl}Propane-2-Sulfonamide	C21H29N3O3S
+2-Thioethenamine	C2H5NS
+Trifluoroacetonyl Coenzyme A	C24H37F3N7O17P3S
+Hg9a-9, Nonanoyl-N-Hydroxyethylglucamide	C17H35NO7
+trans-urocanic acid	C6H6N2O2
+Guanosine-5&#39;-Monophosphate	C10H14N5O8P
+O-Benzylsulfonyl-Serine	C10H13NO5S
+2-Amino-3-[5-(Amino-Carboxy-Methyl)-2,3-Dihydro-Isoxazol-3-Ylsulfanyl]-Propionic Acid	C8H13N3O5S
+AMPCPR	C16H25N5O13P2
+6-(N-Phenylcarbamyl)-2-Naphthalenecarboxamidine	C18H15N3O
+7,9-Dimethylguanine	C7H10N5O
+Methyl alpha-D-mannoside	C7H14O6
+Para-Iodo-D-Phenylalanine Hydroxamic Acid	C9H11IN2O2
+3,6-Anhydro-D-Galactose-2-Sulfate	C6H10O8S
+D-Mannuronic Acid	C6H10O7
+2(S)-Amino-6-Boronohexanoic Acid	C6H15BNO5
+4-[2-(3-Benzyloxycarbonylamino-4-Cyclohexyl-1-Hydroxy-2-Oxo-Butylamino)-5-Guanidino-Pentanoylamino]-4-(1-Carboxy-2-Cyclohexyl-Ethylcarbamoyl)-Butyric Acid	C38H57N7O10
+N-Alpha-L-Acetyl-Arginine	C8H16N4O3
+Thiamin Diphosphate	C12H18N4O7P2S
+Carbobenzoxy-Pro-Lys-Phe-Y(Po2)-Ala-Pro-Ome	C36H52N6O9P
+Cholesterol-Sulfate	C27H46O4S
+Tu-514	C22H41NO7
+Coenzyme A	C21H36N7O16P3S
+N-(5&#39;-Phosphopyridoxyl)-D-Alanine	C11H17N2O7P
+2-(Pyrido[1,2-E]Purin-4-Yl)Amino-Ethanol	C11H11N5O
+5-Methylcytidine-5&#39;-Monophosphate	C10H16N3O8P
+2-[3,4-Dihydroxy-2-Hydroxymethyl-5-(2-Hydroxy-Nonyl)-Tetrahydro-Furan-2-Yloxy]-6-Hydroxymethyl-Tetra Hydro-Pyran-3,4,5-Triol	C20H38O11
+5,10,15,20-Tetrakis(4-Sulpfonatophenyl)-21h,23h-Porphine	C44H34N4O12S4
